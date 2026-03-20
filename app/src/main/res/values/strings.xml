@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ClipSync</string>
+    <string name="accessibility_service_description">ClipSync uses this service to monitor clipboard changes across applications to synchronize your data between devices.</string>
+    <string name="clipboard_monitoring_service_channel_name">Clipboard Monitoring</string>
+    <string name="clipboard_monitoring_service_description">Monitoring clipboard for changes.</string>
+    <string name="clipboard_monitoring_notification_title">ClipSync is active</string>
+    <string name="clipboard_monitoring_notification_content">Monitoring clipboard changes in the background.</string>
+</resources>
